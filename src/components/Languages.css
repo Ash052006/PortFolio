@@ -1,0 +1,57 @@
+.languages .section-headline {
+  margin-bottom: 2rem;
+}
+
+.languages-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  max-width: 360px;
+}
+
+.language-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.language-row:last-child {
+  border-bottom: none;
+}
+
+.language-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.language-name {
+  font-weight: 500;
+  font-size: 0.9375rem;
+  color: var(--color-text);
+}
+
+.language-level {
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+}
+
+.language-dots {
+  display: flex;
+  gap: 6px;
+}
+
+.language-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-border);
+  transition: background 0.25s ease;
+}
+
+.language-dot.filled {
+  background: var(--color-text-muted);
+}

@@ -1,0 +1,43 @@
+.skills .section-headline {
+  margin-bottom: 2rem;
+}
+
+.skills-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.skill-tag {
+  padding: 0.5rem 1rem;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius);
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--color-text-muted);
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 0.5s cubic-bezier(0.25, 0.1, 0.25, 1), transform 0.5s cubic-bezier(0.25, 0.1, 0.25, 1), color 0.2s, border-color 0.2s;
+}
+
+.skills-tags-visible .skill-tag {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.skills-tags-visible .skill-tag:nth-child(1) { transition-delay: 0.02s; }
+.skills-tags-visible .skill-tag:nth-child(2) { transition-delay: 0.04s; }
+.skills-tags-visible .skill-tag:nth-child(3) { transition-delay: 0.06s; }
+.skills-tags-visible .skill-tag:nth-child(4) { transition-delay: 0.08s; }
+.skills-tags-visible .skill-tag:nth-child(5) { transition-delay: 0.1s; }
+.skills-tags-visible .skill-tag:nth-child(6) { transition-delay: 0.12s; }
+.skills-tags-visible .skill-tag:nth-child(7) { transition-delay: 0.14s; }
+.skills-tags-visible .skill-tag:nth-child(8) { transition-delay: 0.16s; }
+.skills-tags-visible .skill-tag:nth-child(9) { transition-delay: 0.18s; }
+.skills-tags-visible .skill-tag:nth-child(n+10) { transition-delay: 0.2s; }
+
+.skill-tag:hover {
+  color: var(--color-text);
+  border-color: var(--color-text-muted);
+}

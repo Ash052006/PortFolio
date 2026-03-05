@@ -1,0 +1,39 @@
+.achievements .section-headline {
+  margin-bottom: 2rem;
+}
+
+.achievements-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.achievement-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid var(--color-border);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: var(--color-text-muted);
+}
+
+.achievement-item:last-child {
+  border-bottom: none;
+}
+
+.achievement-diamond {
+  color: var(--color-text-muted);
+  font-size: 0.5rem;
+  flex-shrink: 0;
+  margin-top: 0.4rem;
+}
+
+.achievement-item strong {
+  color: var(--color-text);
+  font-weight: 500;
+}

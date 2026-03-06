@@ -3,7 +3,8 @@ import HeroContactStrip from './HeroContactStrip'
 import './Hero.css'
 
 export default function Hero() {
-  const { name, title } = resumeData.contact
+  const { name, title, resumePdf } = resumeData.contact
+  const isExternalResume = resumePdf?.startsWith('http')
 
   return (
     <section id="hero" className="hero">
@@ -13,7 +14,13 @@ export default function Hero() {
         <p className="hero-title">{title} — building reliable, user-focused applications.</p>
         <HeroContactStrip />
         <div className="hero-cta">
-          <a href="/resume.pdf" className="hero-btn" download>
+          <a
+            href={resumePdf || '#'}
+            className="hero-btn"
+            download={!isExternalResume ? 'Resume_Aishwary_Saxena.pdf' : undefined}
+            target={isExternalResume ? '_blank' : undefined}
+            rel={isExternalResume ? 'noopener noreferrer' : undefined}
+          >
             Download Resume
           </a>
           <a href="#contact" className="hero-btn hero-btn-outline">

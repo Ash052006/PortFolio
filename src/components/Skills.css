@@ -41,3 +41,9 @@
   color: var(--color-text);
   border-color: var(--color-text-muted);
 }
+
+@media (min-width: 1024px) {
+  .skills-tags {
+    gap: 0.6rem;
+  }
+}

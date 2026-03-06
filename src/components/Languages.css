@@ -55,3 +55,13 @@
 .language-dot.filled {
   background: var(--color-text-muted);
 }
+
+@media (max-width: 768px) {
+  .languages-list {
+    max-width: none;
+  }
+
+  .language-row {
+    padding: 0.875rem 0;
+  }
+}

@@ -35,11 +35,13 @@ export default function Contact() {
           <span className="contact-label">Email</span>
           <span className="contact-value">{email}</span>
         </a>
-        <a href={`tel:${phone}`} className="contact-item">
-          <span className="contact-item-icon"><IconPhone /></span>
-          <span className="contact-label">Phone</span>
-          <span className="contact-value">{displayPhone}</span>
-        </a>
+        {phone && (
+          <a href={`tel:${phone}`} className="contact-item">
+            <span className="contact-item-icon"><IconPhone /></span>
+            <span className="contact-label">Phone</span>
+            <span className="contact-value">{displayPhone}</span>
+          </a>
+        )}
         <div className="contact-item contact-item-static">
           <span className="contact-item-icon"><IconLocation /></span>
           <span className="contact-label">Location</span>

@@ -8,6 +8,12 @@
   gap: 1.5rem;
 }
 
+@media (min-width: 1024px) {
+  .interests-grid {
+    gap: 1.75rem;
+  }
+}
+
 .interest-card {
   padding: 1.5rem;
   background: var(--color-surface);
@@ -38,4 +44,15 @@
   font-size: 0.9375rem;
   line-height: 1.5;
   color: var(--color-text-muted);
+}
+
+@media (max-width: 768px) {
+  .interests-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .interest-card {
+    padding: 1.25rem;
+  }
 }

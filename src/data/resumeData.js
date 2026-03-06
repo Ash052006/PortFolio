@@ -2,12 +2,14 @@ export const resumeData = {
   contact: {
     name: 'Aishwary Saxena',
     title: 'Software Developer',
-    phone: '7223904704',
+    phone: '',
     email: 'Aishwarysaxena2006@gmail.com',
     location: 'Noida',
     github: 'https://github.com/Ash052006',
-    leetcode: 'https://leetcode.com/u/yourprofile',
-    linkedin: 'https://linkedin.com/in/yourprofile',
+    leetcode: 'https://leetcode.com/u/Aishwary2006/',
+    linkedin: 'https://www.linkedin.com/in/aishwary-saxena-2b0258322/',
+    /** Resume PDF: put your file in public/ as resume.pdf, or set a full URL (e.g. Google Drive) */
+    resumePdf: '/resume.pdf',
   },
   summary:
     'Motivated software developer skilled in Python, JavaScript, and full-stack application development. Experienced in building scalable systems, integrating APIs, and developing modular, maintainable code. Strong problem-solving foundation with 150+ LeetCode questions and solid understanding of data structures, algorithms, and OOP. Seeking a Software Developer Intern role to build reliable, efficient, and user-focused applications.',

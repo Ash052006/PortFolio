@@ -1,9 +1,12 @@
 .hero {
   min-height: 100vh;
+  min-height: 100dvh;
   display: flex;
   align-items: center;
   justify-content: center;
   padding: calc(var(--header-height) + 4rem) var(--space-xl) 6rem;
+  padding-left: max(var(--space-xl), env(safe-area-inset-left));
+  padding-right: max(var(--space-xl), env(safe-area-inset-right));
   text-align: center;
   background: var(--color-bg);
 }
@@ -11,6 +14,8 @@
 .hero-inner {
   max-width: 900px;
   margin: 0 auto;
+  width: 100%;
+  min-width: 0;
 }
 
 .hero-eyebrow {
@@ -33,6 +38,7 @@
   color: var(--color-text);
   animation: heroNameIn 1s cubic-bezier(0.25, 0.1, 0.25, 1) 0.2s forwards;
   opacity: 0;
+  overflow-wrap: break-word;
 }
 
 .hero-title {
@@ -46,6 +52,7 @@
   line-height: 1.5;
   opacity: 0;
   animation: heroNameIn 0.8s cubic-bezier(0.25, 0.1, 0.25, 1) 0.4s forwards;
+  overflow-wrap: break-word;
 }
 
 .hero-cta {
@@ -101,4 +108,76 @@
   border-color: var(--color-text);
   color: var(--color-text);
   text-decoration: none;
+}
+
+/* Laptop & desktop: generous spacing, buttons side-by-side with min width */
+@media (min-width: 1024px) {
+  .hero {
+    padding: calc(var(--header-height) + 5rem) var(--space-2xl) 7rem;
+  }
+
+  .hero-cta {
+    gap: 1.25rem;
+  }
+
+  .hero-btn {
+    min-width: 160px;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: calc(var(--header-height) + 1.5rem) max(var(--space-lg), env(safe-area-inset-right)) 3rem max(var(--space-lg), env(safe-area-inset-left));
+  }
+
+  .hero-eyebrow {
+    font-size: 0.8125rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .hero-name {
+    font-size: clamp(2rem, 9vw, 3.5rem);
+    margin-bottom: 0.15em;
+  }
+
+  .hero-title {
+    font-size: clamp(0.9375rem, 3.5vw, 1.125rem);
+    margin-bottom: 1.25rem;
+    padding: 0 0.5rem;
+  }
+
+  .hero-cta {
+    flex-direction: column;
+    gap: 0.75rem;
+    width: 100%;
+    max-width: 100%;
+    padding: 0 0.25rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-btn {
+    min-height: 48px;
+    padding: 14px 20px;
+    width: 100%;
+    max-width: 280px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8125rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: calc(var(--header-height) + 1rem) max(var(--space-md), env(safe-area-inset-right)) 2.5rem max(var(--space-md), env(safe-area-inset-left));
+  }
+
+  .hero-name {
+    font-size: clamp(1.75rem, 8vw, 2.75rem);
+  }
+
+  .hero-cta {
+    margin-bottom: 0;
+  }
 }

@@ -1,6 +1,9 @@
 .footer {
   margin-top: auto;
   padding: 3rem var(--space-xl);
+  padding-left: max(var(--space-xl), env(safe-area-inset-left));
+  padding-right: max(var(--space-xl), env(safe-area-inset-right));
+  padding-bottom: max(3rem, env(safe-area-inset-bottom));
   background: var(--color-bg);
   border-top: 1px solid var(--color-border);
   text-align: center;
@@ -34,4 +37,30 @@
   font-size: 0.75rem;
   color: var(--color-text-muted);
   letter-spacing: 0.02em;
+}
+
+@media (min-width: 1024px) {
+  .footer {
+    padding: 3.5rem var(--space-2xl);
+  }
+
+  .footer-links {
+    gap: 2.5rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 2rem max(var(--space-lg), env(safe-area-inset-right)) max(2rem, env(safe-area-inset-bottom)) max(var(--space-lg), env(safe-area-inset-left));
+  }
+
+  .footer-links {
+    gap: 1.25rem;
+  }
+
+  .footer-links a {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
 }

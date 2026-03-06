@@ -30,6 +30,13 @@
   margin-bottom: 1.5rem;
 }
 
+@media (max-width: 480px) {
+  .loader-ring-wrap {
+    width: 180px;
+    height: 180px;
+  }
+}
+
 .loader-ring {
   position: absolute;
   inset: 0;
@@ -101,7 +108,7 @@
   flex-wrap: wrap;
   justify-content: center;
   align-items: baseline;
-  gap: 0.15em 0.4em;
+  gap: 0.15em 0.7em;
   margin-bottom: 0.5rem;
 }
 

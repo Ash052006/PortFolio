@@ -37,7 +37,7 @@ export default function HeroContactStrip() {
   const displayPhone = formatPhone(phone)
 
   const items = [
-    { label: 'Phone', value: displayPhone, href: `tel:${phone}`, icon: IconPhone },
+    ...(phone ? [{ label: 'Phone', value: displayPhone, href: `tel:${phone}`, icon: IconPhone }] : []),
     { label: 'Email', value: email, href: `mailto:${email}`, icon: IconMail },
     { label: 'Location', value: location, href: null, icon: IconLocation },
     ...(github && github !== '#' ? [{ label: 'GitHub', value: 'Profile', href: github, icon: IconGitHub }] : []),
